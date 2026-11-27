@@ -14,6 +14,7 @@ CLR = 0.2                                          # copper clearance
 HCLR = 0.25                                        # hole clearance
 EDGE = 0.5                                         # copper to edge
 VIA_D, VIA_DR = 0.6, 0.3
+KO_R = 3.0                                         # copper keep-out radius around M2 holes
 M = 0.12                                           # grid-discretisation margin
 NX = int(round((X1 - X0) / RES)) + 1
 NY = int(round((Y1 - Y0) / RES)) + 1
@@ -101,6 +102,8 @@ for p in PADS:
         r = max(p['drill'], p['w']) / 2
         for L in LAYERS:
             add_shape_circle(L, p['x'], p['y'], r, HARD, rt_base=HCLR, rv_base=HCLR)
+            # mounting hardware keep-out: no copper within KO_R of the hole centre (standoff 5 mm, screw head 4 mm)
+            add_shape_circle(L, p['x'], p['y'], KO_R, HARD, rt_base=0.0, rv_base=0.0)
         continue
     for L in p['layers']:
         if p['shape'] == 0 or (abs(p['w'] - p['h']) < 1e-6 and p['shape'] == 0):   # circle
@@ -297,6 +300,8 @@ for c in range(14):
 U1P = {p['net']: p for p in PAD_BY_REF['U1'] if p['net'].startswith('/')}
 FAN = {'F': (1.2, 1.2, 1.3), 'B': (1.2, 1.2, 1.3)}
 order = sorted(U1P, key=lambda n: (0 if 'COL' in n else 1, int(''.join(ch for ch in n if ch.isdigit()))))
+FIRST = ['/COL12', '/COL13', '/COL11']           # far-right columns first: they have the longest, most crowded run to U1
+order = [n for n in FIRST if n in order] + [n for n in order if n not in FIRST]
 for net in order:
     if net in STUB_END:
         i, j = STUB_END[net]; src = {('B', i, j)}

@@ -11,7 +11,7 @@
 | Controller | Waveshare RP2040-Zero, soldered flat on the PCB bottom, USB-C out the back |
 | Switches | Outemu Silent Peach V3 (5-pin silent linear) in Kailh MX hotswap sockets |
 | Matrix | 6 rows × 14 columns, COL2ROW, 83 × 1N4148W (SOD-123) |
-| PCB | 314.325 × 148.825 mm, 2 layers, 1.6 mm, 576 tracks, 119 vias, 8 × M2 holes |
+| PCB | 314.325 × 148.825 mm, 2 layers, 1.6 mm, 709 tracks, 113 vias, 8 × M2 holes with a 3 mm copper keep-out |
 | Checks | ERC 0 errors / 0 warnings · DRC 0 violations / 0 unconnected / 0 parity issues |
 | Firmware | QMK (`RP2040`), Bootmagic on Esc, passes `qmk lint` |
 | Status | PCB design finished, Gerbers ready. Next: footprint fit check, order, build |
@@ -85,7 +85,7 @@ All parts except the stabilizers sit on the **bottom** of the PCB. The assembly 
 
 1. The schematic and the custom RP2040-Zero part were generated from the KLE layout, with the 6 × 14 matrix chosen by optimal assignment.
 2. Every part was placed in KiCad by a script, at the exact layout position: switches, diodes and the controller on the bottom, stabilizers on top.
-3. All 249 connections were routed by a purpose-built 2-layer maze router (`kicad/tools/router.py`): rows on the bottom copper, columns on the top.
+3. All 249 connections were routed by a purpose-built 2-layer maze router (`kicad/tools/router.py`): rows on the bottom copper, columns on the top. No copper comes within 3 mm of a screw hole, so the case standoffs and screw heads never sit on a trace.
 4. Everything was verified with ERC, DRC and an independent Gerber render.
 
 Each script, with its full code, every click in KiCad and every problem hit along the way are documented in **[docs/BUILD_REPORT.md](docs/BUILD_REPORT.md)**.

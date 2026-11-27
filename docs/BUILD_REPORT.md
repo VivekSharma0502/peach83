@@ -15,7 +15,7 @@ This report records everything done on the PCB on 27 Nov 2026: every decision, s
 | Switches | Outemu Silent Peach V3 (5-pin) in Kailh MX hotswap sockets |
 | Matrix | 6 rows × 14 columns, COL2ROW, 83 × 1N4148W diodes |
 | Parts on the PCB | 83 switches (SW), 83 diodes (D), 4 stabilizers (ST), 1 controller (U1), 8 screw holes (H) |
-| Copper | 576 track segments (0.25 mm), 119 vias (0.6 mm / 0.3 mm drill) |
+| Copper | 709 track segments (0.25 mm), 113 vias (0.6 mm / 0.3 mm drill); no copper within 3 mm of any screw hole |
 | Schematic check (ERC) | 0 errors, 0 warnings |
 | PCB check (DRC) | 0 violations, 0 warnings, 0 unconnected, 0 schematic-parity issues |
 | Order file | `kicad\keyboard83-gerbers-JLCPCB.zip` (12 files) |
@@ -25,6 +25,22 @@ This report records everything done on the PCB on 27 Nov 2026: every decision, s
 Nothing was installed on Vivek's PC. The only download was 9 files from the marbastlib library (7 footprints, 1 symbol library, the licence; about 102 KB), copied into the project with his approval.
 
 One check is still open before ordering. The RP2040-Zero footprint was built from the pad layout of Waveshare's RP2040-Matrix, which has the same 23.5 × 18 mm outline. Print the PCB bottom at 1:1 and lay a real Zero on it to confirm the pads line up.
+
+## Revision 2 (28 Nov 2026): copper keep-out around the screw holes
+
+The case review found three traces running under mounting hardware: ROW4 (bottom) and COL9 (top) next to H4, and ROW3 (bottom) next to H6. Nearest copper was 1.5 mm from a hole centre, so the 5 mm case standoffs sat on bottom-layer traces and an M2 screw head (4 mm) sat on a top-layer trace. Nothing could short (plastic standoffs, a single trace under the screw), but copper under fasteners is avoided on purpose, so the board was rerouted before ordering.
+
+| Change | Detail |
+| --- | --- |
+| Rule areas | 8 keep-outs named `M2 keep-out H1` … `H8`: 3.0 mm radius on F.Cu and B.Cu; no tracks, vias or pours; pads and footprints allowed |
+| Router | `KO_R = 3.0` blocks copper within 3 mm of each NPTH centre; COL12, COL13 and COL11 now connect to U1 first (COL12 failed with the default order) |
+| Applied with | `kicad\tools\step11_hole_keepout.py` in the PCB Editor scripting console, then Ctrl+S |
+| Copper | 709 segments, 113 vias (was 576 / 119); total track length 6.07 m (was 5.53 m) |
+| DRC | 0 violations, 0 unconnected pads, 0 footprint errors |
+| Gerbers | Re-plotted with the same settings and re-zipped (12 files). Measured on the Gerber render: nearest copper to any hole centre is now 3.15 mm |
+| Backups | `kicad\backup\` on the PC holds the revision 1 PCB, routes, router, DRC report and Gerber zip |
+
+Everything else (placement, holes, schematic, firmware) is unchanged. Sections 6 and 7 below describe revision 1; the numbers in the summary table and the per-net table are for revision 2.
 
 ## 2. Project folder: every file
 
@@ -42,7 +58,7 @@ Everything lives in one folder, `C:\Users\sharm\Documents\KiCad\keyboard83`, and
 | --- | --- | --- |
 | `keyboard83.kicad_pro` | 17 KB | Project file; open this one |
 | `keyboard83.kicad_sch` | 380 KB | Schematic: 83 SW + 83 D + 4 ST + U1, power symbols (KiCad 10 format) |
-| `keyboard83.kicad_pcb` | 1.7 MB | The finished PCB: placement, 576 tracks, 119 vias, 8 holes, outline |
+| `keyboard83.kicad_pcb` | 1.7 MB | The finished PCB: placement, 709 tracks, 113 vias, 8 holes, 8 keep-out areas, outline |
 | `keyboard83.kicad_prl` | 3 KB | KiCad's local view settings (safe to ignore) |
 | `keyboard83-schematic.pdf` | 712 KB | Printable schematic |
 | `sym-lib-table` | 0.3 KB | Project symbol libraries: `PCM_marbastlib-mx`, `keyboard83` |
@@ -87,7 +103,7 @@ Everything lives in one folder, `C:\Users\sharm\Documents\KiCad\keyboard83`, and
 | `dump_board.py` | 2 KB | Exports pads/nets to `board_dump.json` for the router |
 | `board_dump.json` | 234 KB | 960 pads with position, size, layer, net |
 | `router.py` | 13 KB | The 2-layer router (runs on a PC with Python + numpy, not in KiCad) |
-| `routes.json` | 29 KB | Router output: all 576 segments and 119 vias with coordinates |
+| `routes.json` | 36 KB | Router output: all 709 segments and 113 vias with coordinates |
 | `step10_tracks.py` | 1 KB | Steps 10–11: writes `routes.json` into the PCB |
 | `routing-preview.png` | 283 KB | Picture of the routing |
 | `generators\` | 14 files | Scripts that made the schematic and the RP2040-Zero part (section 8.6) |
@@ -579,36 +595,37 @@ All 576 track segments and 119 vias came from our own router (`kicad\tools\route
 | 1 | First version | 554 | 119 | none | 0 unconnected; 1 error (via in U1 keep-out) + 138 hole-to-hole warnings |
 | 2 | Vias keep 0.25 mm from every drill; no via in SMD pads; keep-out sized for vias | 558 | 116 | COL7 → U1 | not run |
 | 3 | Reserved exit stubs on every U1 pad | 557 | 112 | COL11, COL12 → U1 | not run |
-| 4 | Stubs only on side pads; bottom pads route directly | **576** | **119** | **none** | **0 errors, 0 warnings, 0 unconnected** |
+| 4 | Stubs only on side pads; bottom pads route directly | 576 | 119 | none | 0 errors, 0 warnings, 0 unconnected |
+| 5 (rev 2) | 3 mm copper keep-out around the 8 M2 holes; COL12/13/11 to U1 first | **709** | **113** | **none** | **0 violations, 0 unconnected** |
 
 ### Every net
 
-The top layer carries mostly columns and the bottom mostly rows and diode links. Lengths are centreline lengths of the segments. The exact coordinates of all 576 segments and 119 vias are in `kicad\tools\routes.json`: each segment is `[net, layer, x1, y1, x2, y2]`, each via `[net, x, y]`, in mm.
+The top layer carries mostly columns and the bottom mostly rows and diode links. Lengths are centreline lengths of the segments. These figures are for the final routing (revision 2, with the screw-hole keep-out). The exact coordinates of all 709 segments and 113 vias are in `kicad\tools\routes.json`: each segment is `[net, layer, x1, y1, x2, y2]`, each via `[net, x, y]`, in mm.
 
 | Net | Connects | Top segments | Top length (mm) | Bottom segments | Bottom length (mm) | Vias |
 | --- | --- | --- | --- | --- | --- | --- |
-| COL0 | 6 switch pin-1s + U1 | 11 | 91.5 | 9 | 156.7 | 5 |
-| COL1 | 6 switch pin-1s + U1 | 10 | 109.0 | 8 | 131.6 | 5 |
-| COL2 | 6 switch pin-1s + U1 | 10 | 106.9 | 8 | 111.5 | 5 |
-| COL3 | 6 switch pin-1s + U1 | 11 | 130.0 | 10 | 57.8 | 7 |
-| COL4 | 5 switch pin-1s + U1 | 9 | 113.8 | 7 | 42.2 | 6 |
-| COL5 | 6 switch pin-1s + U1 | 9 | 103.8 | 11 | 47.2 | 5 |
-| COL6 | 6 switch pin-1s + U1 | 11 | 94.6 | 10 | 22.4 | 5 |
-| COL7 | 6 switch pin-1s + U1 | 13 | 119.4 | 7 | 7.2 | 6 |
-| COL8 | 6 switch pin-1s + U1 | 15 | 134.2 | 8 | 33.3 | 7 |
-| COL9 | 6 switch pin-1s + U1 | 15 | 156.5 | 8 | 17.2 | 7 |
-| COL10 | 6 switch pin-1s + U1 | 13 | 134.9 | 12 | 57.2 | 7 |
-| COL11 | 6 switch pin-1s + U1 | 13 | 151.2 | 11 | 74.7 | 7 |
-| COL12 | 6 switch pin-1s + U1 | 14 | 127.7 | 13 | 95.2 | 6 |
-| COL13 | 6 switch pin-1s + U1 | 13 | 89.8 | 8 | 142.5 | 5 |
-| ROW0 | 14 diode cathodes + U1 | 2 | 5.2 | 21 | 300.7 | 2 |
-| ROW1 | 14 diode cathodes + U1 | 7 | 27.2 | 24 | 312.6 | 4 |
-| ROW2 | 14 diode cathodes + U1 | 9 | 51.8 | 21 | 303.3 | 4 |
-| ROW3 | 14 diode cathodes + U1 | 9 | 63.7 | 20 | 313.0 | 6 |
-| ROW4 | 14 diode cathodes + U1 | 5 | 59.2 | 25 | 338.3 | 8 |
-| ROW5 | 13 diode cathodes + U1 | 8 | 42.6 | 45 | 556.7 | 12 |
-| Net-(D1-A) … Net-(D83-A) | 83 nets, socket pad 2 → diode anode | 0 | 0 | 83 | 492.2 | 0 |
-| **Total** |  | **207** | **1,913.3** | **369** | **3,613.5** | **119** |
+| COL0 | 6 switch pin-1s + U1 | 12 | 131.9 | 10 | 156.8 | 5 |
+| COL1 | 6 switch pin-1s + U1 | 17 | 138.0 | 8 | 131.9 | 5 |
+| COL2 | 6 switch pin-1s + U1 | 15 | 132.7 | 8 | 111.6 | 5 |
+| COL3 | 6 switch pin-1s + U1 | 26 | 169.7 | 8 | 46.8 | 6 |
+| COL4 | 5 switch pin-1s + U1 | 24 | 139.7 | 6 | 30.7 | 5 |
+| COL5 | 6 switch pin-1s + U1 | 17 | 135.3 | 10 | 46.6 | 5 |
+| COL6 | 6 switch pin-1s + U1 | 25 | 116.1 | 12 | 22.4 | 5 |
+| COL7 | 6 switch pin-1s + U1 | 21 | 154.7 | 7 | 7.2 | 6 |
+| COL8 | 6 switch pin-1s + U1 | 29 | 170.9 | 9 | 22.1 | 6 |
+| COL9 | 6 switch pin-1s + U1 | 19 | 199.4 | 7 | 3.7 | 6 |
+| COL10 | 6 switch pin-1s + U1 | 19 | 166.9 | 16 | 54.7 | 9 |
+| COL11 | 6 switch pin-1s + U1 | 20 | 201.7 | 9 | 40.8 | 7 |
+| COL12 | 6 switch pin-1s + U1 | 17 | 166.0 | 23 | 93.9 | 6 |
+| COL13 | 6 switch pin-1s + U1 | 15 | 129.8 | 7 | 142.3 | 5 |
+| ROW0 | 14 diode cathodes + U1 | 3 | 22.9 | 20 | 310.7 | 2 |
+| ROW1 | 14 diode cathodes + U1 | 5 | 33.1 | 22 | 330.2 | 4 |
+| ROW2 | 14 diode cathodes + U1 | 5 | 67.2 | 23 | 315.4 | 4 |
+| ROW3 | 14 diode cathodes + U1 | 19 | 108.4 | 22 | 305.6 | 4 |
+| ROW4 | 14 diode cathodes + U1 | 8 | 76.8 | 23 | 351.3 | 6 |
+| ROW5 | 13 diode cathodes + U1 | 11 | 69.3 | 49 | 526.9 | 12 |
+| Net-(D1-A) … Net-(D83-A) | 83 nets, socket pad 2 → diode anode | 0 | 0.0 | 83 | 492.2 | 0 |
+| **Total** |  | **327** | **2,530.3** | **382** | **3,543.8** | **113** |
 
 ROW5 is the longest and has the most vias because it collects the bottom row, the 3 arrows and the 3 folded keys (F7 in the F-row, 3 in the number row, I in the Q row). GND has no tracks: it is a single pad on U1. The two unused U1 pads (5V, 3V3) have no tracks.
 
@@ -636,6 +653,7 @@ On another PC, change the folder in that path. Every KiCad script is safe to run
 | 3 | `tools\dump_board.py` | KiCad console | 10 | Writes `board_dump.json` (pads, nets, outline, rules) | `wrote … 960 pads` |
 | 4 | `tools\router.py` | Python 3 + numpy | 10 | Routes all nets, writes `routes.json` | `segments 576 vias 119 fails []` |
 | 5 | `tools\step10_tracks.py` | KiCad console | 10–11 | Replaces all tracks/vias with `routes.json` | `tracks 576 vias 119 missing nets set()` |
+| 6 | `tools\step11_hole_keepout.py` | KiCad console | rev 2 | Adds the 8 hole keep-outs, then replaces all tracks/vias with `routes.json` | 709 tracks, 113 vias; DRC clean |
 | 6 | `generators\parse.py` | Python 3 | 1 | KLE JSON → `keys.json` | `83` + key list |
 | 7 | `generators\checkdxf.py` | Python 3 | 1 | Checks plate cutouts against the layout | `keys matched 83 / 83` |
 | 8 | `generators\assign3.py` | Python 3 + numpy + scipy | 3 | Picks the 6 × 14 matrix → `assigned.json` | the matrix grid + folded keys |
@@ -1844,7 +1862,7 @@ Every check passed with zero errors and zero warnings, and the final Gerber file
 | 10 | U1 orientation | `place_keys.py` self-check | Pad 1 (5V) top-right, USB-C toward the back edge |
 | 11 | DRC after placement + holes | Inspect → Design Rules Checker | 0 violations, 0 warnings, 0 parity; 249 unconnected (before routing) |
 | 12 | DRC after routing | Inspect → Design Rules Checker (with parity test) | **Violations 0, Unconnected 0, Schematic parity 0, Errors 0, Warnings 0** |
-| 13 | Board statistics | KiCad status bar | 960 pads, 119 vias, 576 track segments, 106 nets, 0 unrouted |
+| 13 | Board statistics | KiCad status bar | 960 pads, 113 vias, 709 track segments, 106 nets, 0 unrouted |
 | 14 | Gerber plot | Plot dialog | "Done.", 0 errors, 0 warnings |
 | 15 | Drill files | Generate Drill Files | PTH: 0.300, 3.000, 3.048 mm; NPTH: 1.750, 2.200, 3.988 mm |
 | 16 | Final Gerbers | gerbv render (outside KiCad) | Top and bottom copper, holes and outline line up; no stray copper |
