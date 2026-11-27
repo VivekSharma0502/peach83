@@ -1,0 +1,271 @@
+{
+  "sources": {
+    "switch-plate.dxf": "da894e18c3d91def9c53eb9861e236840fc2c398c293ce30f3b61177c678d63b",
+    "keyboard-layout.json": "d3a1690d24461d7924ba5ab6602eb2b9704d016d8faff226842fe724a282f9b1",
+    "keyboard83.kicad_pcb": "6fcee70a68e2fd8c76d1cb275b3fd041e7a8a889662c75a662862765f85b7e4f"
+  },
+  "plate_error_mm": 0.001695410616946809,
+  "pcb_error_mm": 5.000000000521254e-05,
+  "revision": 2,
+  "floor_mm": 3.0,
+  "pilot_diameter_depth_mm": [
+    3.2,
+    4.0
+  ],
+  "pcb_keepouts": {
+    "H3": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H2": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H1": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H6": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H4": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H8": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H5": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    },
+    "H7": {
+      "vertices": 36,
+      "nominal_radius_mm": 3.0
+    }
+  },
+  "boss_top_od_neck_base_od_mm": [
+    6.0,
+    4.0,
+    9.6
+  ],
+  "wall_joint": {
+    "engagement_mm": 2.0,
+    "clearance_mm": 0.2,
+    "tongue_width_mm": 1.2,
+    "verified_front_and_back": true,
+    "halves_overlap_mm3": 0
+  },
+  "component_clearances": {
+    "socket": {
+      "full_boss": {
+        "boss": "H7",
+        "component": "SW66",
+        "gap_mm": 0.7122800000000057
+      },
+      "flare_and_gussets": {
+        "boss": "H7",
+        "component": "SW66",
+        "gap_mm": 1.2277388966714415
+      },
+      "envelope_count": 83
+    },
+    "diode": {
+      "full_boss": {
+        "boss": "H7",
+        "component": "D52",
+        "gap_mm": 0.8976355011724733
+      },
+      "flare_and_gussets": {
+        "boss": "H7",
+        "component": "D52",
+        "gap_mm": 1.343781787704081
+      },
+      "envelope_count": 83
+    },
+    "stabilizer": {
+      "full_boss": {
+        "boss": "H6",
+        "component": "ST60",
+        "gap_mm": 1.3244758346587329
+      },
+      "flare_and_gussets": {
+        "boss": "H6",
+        "component": "ST60",
+        "gap_mm": 1.6595891770540456
+      },
+      "envelope_count": 16
+    },
+    "module": {
+      "full_boss": {
+        "boss": "H4",
+        "component": "U1",
+        "gap_mm": 21.939507410200342
+      },
+      "flare_and_gussets": {
+        "boss": "H4",
+        "component": "U1",
+        "gap_mm": 21.939507410200342
+      },
+      "envelope_count": 1
+    }
+  },
+  "rear_strap_to_module_mm": 6.252963482895092,
+  "floor_pad_bottom_skin_mm": 1.4000000000000004,
+  "wall_pad_outer_skin_mm": 1.4000000000000004,
+  "frontmost_keytop_center_bare_mm": 28.088262761842554,
+  "frontmost_keytop_center_with_feet_mm": 28.888262761842554,
+  "spacebar_center_bare_mm": 28.58607956815475,
+  "spacebar_center_with_feet_mm": 29.386079568154752,
+  "frontmost_key_center_y_mm": 139.3,
+  "spacebar_center_y_mm": 134.53750000000002,
+  "plate_dxf_sha256": {
+    "plate-extended.dxf": "031b1e2fbec9f8a9cd7b43e2256c0b62c86177d0f085a9cc1d65e5f88ea3e29e",
+    "plate-key-area.dxf": "21ede62cf858717e206afc2d27a8673e4f3c609a4a00e7e0efba96832b442d4a"
+  },
+  "seats_mm": [
+    18.71918217587829,
+    18.666917944244464,
+    15.45266769876412,
+    15.400403467130293,
+    15.45266769876412,
+    9.520677408324786,
+    9.180959902704911,
+    8.63218547054973
+  ],
+  "boss_axis_errors_mm": [
+    0.0,
+    1.7763568394002505e-15,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "distances_mm": {
+    "tray_plate": 0.9499999999999863,
+    "tray_caps_up": 1.7613914953807628,
+    "tray_caps_down": 1.4499999999999351,
+    "bridge_to_pcb": 4.09492830307446,
+    "rear_bridge_to_pcb": 7.799999999999999
+  },
+  "parts": {
+    "tray-one-piece": {
+      "size": [
+        324.2264,
+        161.3485,
+        33.2236
+      ],
+      "cm3": 243.55758461349504,
+      "stl": {
+        "triangles": 20310,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 243.55518729497754
+      }
+    },
+    "tray-left": {
+      "size": [
+        132.0507,
+        161.3485,
+        33.2236
+      ],
+      "cm3": 101.11455470442868,
+      "stl": {
+        "triangles": 13406,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 101.11340524060437
+      }
+    },
+    "tray-right": {
+      "size": [
+        194.1757,
+        161.3485,
+        33.2236
+      ],
+      "cm3": 143.5458215450227,
+      "stl": {
+        "triangles": 17892,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 143.5440906063463
+      }
+    },
+    "bridge-print-3": {
+      "size": [
+        36.0012,
+        12.0012,
+        3.0012
+      ],
+      "cm3": 1.2096901625450642,
+      "stl": {
+        "triangles": 2556,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 1.2097065226295345
+      }
+    },
+    "back-wall-strap": {
+      "size": [
+        36.0012,
+        8.0012,
+        3.0012
+      ],
+      "cm3": 0.8308911491780157,
+      "stl": {
+        "triangles": 1540,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 0.8308854642751683
+      }
+    },
+    "test-boss": {
+      "size": [
+        20.0,
+        20.0,
+        22.0336
+      ],
+      "cm3": 2.3420012819348277,
+      "stl": {
+        "triangles": 2044,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 2.3415405836264624
+      }
+    },
+    "test-usb": {
+      "size": [
+        40.0,
+        25.4111,
+        33.2213
+      ],
+      "cm3": 7.146545062686157,
+      "stl": {
+        "triangles": 552,
+        "connected": true,
+        "watertight": true,
+        "oriented": true,
+        "volume_cm3": 7.146556469344999
+      }
+    }
+  },
+  "rim_front_mm": 16.62999430236054,
+  "rim_back_mm": 33.221274634518835,
+  "usb_outer_z": 20.93892922672066,
+  "usb_edge_z": 20.421513333545775,
+  "floor_gaps_mm": [
+    4.6,
+    17.54323696411719,
+    20.156448545808527
+  ]
+}

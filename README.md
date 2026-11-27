@@ -14,7 +14,7 @@
 | PCB | 314.325 × 148.825 mm, 2 layers, 1.6 mm, 709 tracks, 113 vias, 8 × M2 holes with a 3 mm copper keep-out |
 | Checks | ERC 0 errors / 0 warnings · DRC 0 violations / 0 unconnected / 0 parity issues |
 | Firmware | QMK (`RP2040`), Bootmagic on Esc, passes `qmk lint` |
-| Status | PCB design finished, Gerbers ready. Next: footprint fit check, order, build |
+| Status | PCB and case designed, Gerbers and STLs ready. Next: footprint fit check, test prints, order, build |
 
 ## Repository layout
 
@@ -32,10 +32,11 @@ peach83/
 │   ├── tools/                     placement, hole, export, routing and import scripts
 │   │   └── generators/            scripts that generated the schematic and parts
 │   ├── sym-lib-table, fp-lib-table
-│   └── DRC.rpt                    report from the first routing attempt (since fixed)
+│   └── DRC.rpt                    DRC report: 0 violations, 0 unconnected
 ├── firmware/qmk/keyboard83/       QMK keyboard definition + default keymap
 ├── layout/                        KLE layout (source of every key position)
 ├── plate/                         switch plate DXF, 314.325 × 123.825 mm
+├── mechanical/                    6° wedge case (STL/STEP), plate DXFs, fabrication guide, CAD source
 └── docs/
     ├── BUILD_REPORT.md            the full build log: every step, script, track and check
     └── images/                    Gerber renders, routing preview, layout, plate
@@ -76,10 +77,13 @@ F7, 3 and I are wired to ROW5 so the matrix fits the module's 20 edge pins. The 
 | Waveshare RP2040-Zero (no headers) | 1 |
 | Outemu Silent Peach V3 switches | 83 |
 | Screw-in PCB-mount stabilizers | 1 × 2u, 2 × 2.25u, 1 × 6.25u |
-| M2 screws + standoffs | 8 |
-| Plate (laser-cut from `plate/switch-plate.dxf`) | 1 |
+| M2 heat-set inserts (M2 × 3, ~3.6 mm OD) | 16 (8 for a one-piece tray) |
+| M2 × 4 screws (PCB) / M2 × 6 screws (case straps) | 8 / 8 |
+| Plate, 1.5 mm (cut from `mechanical/plates/plate-extended.dxf`) | 1 |
+| Case (`mechanical/case/`, 3D printed) | 1 |
+| Rubber feet, Ø10 × 2 mm | 4 |
 
-All parts except the stabilizers sit on the **bottom** of the PCB. The assembly order, diode orientation and case numbers (hole positions, USB-C slot, clearances) are in [the build report](docs/BUILD_REPORT.md#11-for-the-friend-firmware-and-case).
+All parts except the stabilizers sit on the **bottom** of the PCB. The assembly order, diode orientation and case numbers (hole positions, USB-C slot, clearances) are in [the build report](docs/BUILD_REPORT.md#11-for-the-friend-firmware-and-case). The case, plate and hardware are in **[mechanical/](mechanical/README.md)**.
 
 ## How the PCB was made
 
@@ -93,10 +97,11 @@ Each script, with its full code, every click in KiCad and every problem hit alon
 ## Before ordering
 
 - [ ] Print the bottom copper at 1:1, mirrored, and check a real RP2040-Zero lines up with its pads. The footprint geometry comes from Waveshare's RP2040-Matrix, which has the same outline.
-- [ ] Confirm the case design matches the 8 screw holes and the USB-C slot.
+- [x] Case matches the 8 screw holes and the USB-C slot (read straight from the PCB file).
+- [ ] Print `mechanical/case/test-boss.stl` and `test-usb.stl`: check one insert and the real USB-C cable.
 
 ## Credits
 
-- **PCB:** Vivek Sharma ([@VivekSharma0502](https://github.com/VivekSharma0502)). **Firmware and case:** a friend.
+- **PCB:** Vivek Sharma ([@VivekSharma0502](https://github.com/VivekSharma0502)). **Case:** Vivek Sharma. **Firmware:** a friend.
 - Hotswap and stabilizer footprints from [marbastlib](https://github.com/ebastler/marbastlib) by ebastler, under CERN-OHL-P v2 (licence in `kicad/libs/marbastlib-LICENSE.txt`).
 - The design workflow, scripts and documentation were developed with the help of Claude, Anthropic's AI assistant.
