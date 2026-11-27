@@ -1,0 +1,573 @@
+** Drc report for keyboard83.kicad_pcb **
+** Created on 2026-11-27T20:51:07 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 139 DRC violations **
+[items_not_allowed]: Items not allowed (keepout area 'RP2040-Zero underside' of U1)
+    Rule: keepout area 'RP2040-Zero underside' of U1; error
+    @(200.0000 mm, 55.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0117 mm)
+    Rule: board setup constraints; warning
+    @(346.2275 mm, 171.7600 mm): PTH pad 1 [/COL13] of SW83
+    @(346.8000 mm, 170.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0975 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 147.9475 mm): PTH pad 1 [/COL13] of SW72
+    @(351.0000 mm, 146.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0475 mm)
+    Rule: board setup constraints; warning
+    @(351.0000 mm, 127.2000 mm): Via [/COL13] on F.Cu - B.Cu
+    @(350.9900 mm, 128.8975 mm): PTH pad 1 [/COL13] of SW59
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 109.8475 mm): PTH pad 1 [/COL13] of SW45
+    @(351.0000 mm, 108.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 90.7975 mm): PTH pad 1 [/COL13] of SW30
+    @(351.0000 mm, 89.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0135 mm)
+    Rule: board setup constraints; warning
+    @(326.6000 mm, 170.2000 mm): Via [/COL12] on F.Cu - B.Cu
+    @(327.1775 mm, 171.7600 mm): PTH pad 1 [/COL12] of SW82
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0692 mm)
+    Rule: board setup constraints; warning
+    @(327.1775 mm, 152.7100 mm): PTH pad 1 [/COL12] of SW73
+    @(327.0000 mm, 151.0000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0723 mm)
+    Rule: board setup constraints; warning
+    @(310.5088 mm, 128.8975 mm): PTH pad 1 [/COL12] of SW58
+    @(310.8000 mm, 127.2000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0041 mm)
+    Rule: board setup constraints; warning
+    @(317.8000 mm, 108.2000 mm): Via [/COL12] on F.Cu - B.Cu
+    @(317.6525 mm, 109.8475 mm): PTH pad 1 [/COL12] of SW44
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0269 mm)
+    Rule: board setup constraints; warning
+    @(312.8900 mm, 90.7975 mm): PTH pad 1 [/COL12] of SW29
+    @(313.4000 mm, 89.2000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0713 mm)
+    Rule: board setup constraints; warning
+    @(308.1275 mm, 171.7600 mm): PTH pad 1 [/COL11] of SW81
+    @(307.4000 mm, 170.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(296.2000 mm, 146.2000 mm): Via [/COL11] on F.Cu - B.Cu
+    @(296.2212 mm, 147.9475 mm): PTH pad 1 [/COL11] of SW71
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0654 mm)
+    Rule: board setup constraints; warning
+    @(279.5525 mm, 128.8975 mm): PTH pad 1 [/COL11] of SW57
+    @(279.8000 mm, 127.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0552 mm)
+    Rule: board setup constraints; warning
+    @(293.8400 mm, 109.8475 mm): PTH pad 1 [/COL11] of SW43
+    @(293.4000 mm, 108.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0042 mm)
+    Rule: board setup constraints; warning
+    @(284.3150 mm, 90.7975 mm): PTH pad 1 [/COL11] of SW28
+    @(285.2000 mm, 89.4000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0285 mm)
+    Rule: board setup constraints; warning
+    @(284.3150 mm, 166.9975 mm): PTH pad 1 [/COL10] of SW80
+    @(283.8000 mm, 165.4000 mm): Via [/COL10] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0977 mm)
+    Rule: board setup constraints; warning
+    @(270.0000 mm, 146.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(270.0275 mm, 147.9475 mm): PTH pad 1 [/COL10] of SW70
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0734 mm)
+    Rule: board setup constraints; warning
+    @(260.8000 mm, 127.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(260.5025 mm, 128.8975 mm): PTH pad 1 [/COL10] of SW56
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0430 mm)
+    Rule: board setup constraints; warning
+    @(274.4000 mm, 108.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(274.7900 mm, 109.8475 mm): PTH pad 1 [/COL10] of SW42
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0314 mm)
+    Rule: board setup constraints; warning
+    @(265.2650 mm, 90.7975 mm): PTH pad 1 [/COL10] of SW27
+    @(266.2000 mm, 89.4000 mm): Via [/COL10] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0804 mm)
+    Rule: board setup constraints; warning
+    @(264.6000 mm, 165.4000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(265.2650 mm, 166.9975 mm): PTH pad 1 [/COL9] of SW79
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(251.0000 mm, 146.2000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(250.9775 mm, 147.9475 mm): PTH pad 1 [/COL9] of SW69
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0827 mm)
+    Rule: board setup constraints; warning
+    @(241.4525 mm, 128.8975 mm): PTH pad 1 [/COL9] of SW55
+    @(241.8000 mm, 127.2000 mm): Via [/COL9] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(255.7400 mm, 109.8475 mm): PTH pad 1 [/COL9] of SW41
+    @(255.2000 mm, 108.2000 mm): Via [/COL9] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0512 mm)
+    Rule: board setup constraints; warning
+    @(246.8000 mm, 89.2000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(246.2150 mm, 90.7975 mm): PTH pad 1 [/COL9] of SW26
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0618 mm)
+    Rule: board setup constraints; warning
+    @(246.2150 mm, 166.9975 mm): PTH pad 1 [/COL8] of SW78
+    @(245.6000 mm, 165.4000 mm): Via [/COL8] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0990 mm)
+    Rule: board setup constraints; warning
+    @(231.9275 mm, 147.9475 mm): PTH pad 1 [/COL8] of SW68
+    @(232.0000 mm, 146.2000 mm): Via [/COL8] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0934 mm)
+    Rule: board setup constraints; warning
+    @(222.8000 mm, 127.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(222.4025 mm, 128.8975 mm): PTH pad 1 [/COL8] of SW54
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0688 mm)
+    Rule: board setup constraints; warning
+    @(236.2000 mm, 108.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(236.6900 mm, 109.8475 mm): PTH pad 1 [/COL8] of SW40
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0691 mm)
+    Rule: board setup constraints; warning
+    @(227.8000 mm, 89.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(227.1650 mm, 90.7975 mm): PTH pad 1 [/COL8] of SW25
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0992 mm)
+    Rule: board setup constraints; warning
+    @(212.8775 mm, 147.9475 mm): PTH pad 1 [/COL7] of SW67
+    @(212.8000 mm, 146.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0654 mm)
+    Rule: board setup constraints; warning
+    @(203.3525 mm, 128.8975 mm): PTH pad 1 [/COL7] of SW53
+    @(203.6000 mm, 127.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(198.5900 mm, 109.8475 mm): PTH pad 1 [/COL7] of SW38
+    @(199.6000 mm, 108.6000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0552 mm)
+    Rule: board setup constraints; warning
+    @(217.6400 mm, 109.8475 mm): PTH pad 1 [/COL7] of SW39
+    @(217.2000 mm, 108.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0195 mm)
+    Rule: board setup constraints; warning
+    @(208.1150 mm, 90.7975 mm): PTH pad 1 [/COL7] of SW24
+    @(208.6000 mm, 89.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0977 mm)
+    Rule: board setup constraints; warning
+    @(193.8000 mm, 146.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(193.8275 mm, 147.9475 mm): PTH pad 1 [/COL6] of SW66
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0734 mm)
+    Rule: board setup constraints; warning
+    @(184.6000 mm, 127.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(184.3025 mm, 128.8975 mm): PTH pad 1 [/COL6] of SW52
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0605 mm)
+    Rule: board setup constraints; warning
+    @(180.0000 mm, 108.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(179.5400 mm, 109.8475 mm): PTH pad 1 [/COL6] of SW37
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(189.0000 mm, 89.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(189.0650 mm, 90.7975 mm): PTH pad 1 [/COL6] of SW23
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0101 mm)
+    Rule: board setup constraints; warning
+    @(179.5400 mm, 66.9850 mm): PTH pad 1 [/COL6] of SW7
+    @(181.2000 mm, 67.0000 mm): Via [/COL6] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0424 mm)
+    Rule: board setup constraints; warning
+    @(177.1588 mm, 166.9975 mm): PTH pad 1 [/COL5] of SW77
+    @(176.6000 mm, 165.4000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(174.8000 mm, 146.2000 mm): Via [/COL5] on F.Cu - B.Cu
+    @(174.7775 mm, 147.9475 mm): PTH pad 1 [/COL5] of SW65
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0662 mm)
+    Rule: board setup constraints; warning
+    @(165.2525 mm, 128.8975 mm): PTH pad 1 [/COL5] of SW51
+    @(165.0000 mm, 127.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0746 mm)
+    Rule: board setup constraints; warning
+    @(160.4900 mm, 109.8475 mm): PTH pad 1 [/COL5] of SW36
+    @(161.0000 mm, 108.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0618 mm)
+    Rule: board setup constraints; warning
+    @(170.0150 mm, 90.7975 mm): PTH pad 1 [/COL5] of SW22
+    @(169.4000 mm, 89.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0990 mm)
+    Rule: board setup constraints; warning
+    @(155.8000 mm, 146.2000 mm): Via [/COL4] on F.Cu - B.Cu
+    @(155.7275 mm, 147.9475 mm): PTH pad 1 [/COL4] of SW64
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0595 mm)
+    Rule: board setup constraints; warning
+    @(146.2025 mm, 128.8975 mm): PTH pad 1 [/COL4] of SW50
+    @(146.0000 mm, 127.2000 mm): Via [/COL4] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0364 mm)
+    Rule: board setup constraints; warning
+    @(141.4400 mm, 109.8475 mm): PTH pad 1 [/COL4] of SW35
+    @(141.8000 mm, 108.2000 mm): Via [/COL4] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0483 mm)
+    Rule: board setup constraints; warning
+    @(150.0000 mm, 89.4000 mm): Via [/COL4] on F.Cu - B.Cu
+    @(150.9650 mm, 90.7975 mm): PTH pad 1 [/COL4] of SW21
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0992 mm)
+    Rule: board setup constraints; warning
+    @(136.6000 mm, 146.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(136.6775 mm, 147.9475 mm): PTH pad 1 [/COL3] of SW63
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(126.8000 mm, 127.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(127.1525 mm, 128.8975 mm): PTH pad 1 [/COL3] of SW49
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0430 mm)
+    Rule: board setup constraints; warning
+    @(122.0000 mm, 108.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(122.3900 mm, 109.8475 mm): PTH pad 1 [/COL3] of SW34
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(114.0000 mm, 89.6000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(112.8650 mm, 90.7975 mm): PTH pad 1 [/COL3] of SW19
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0204 mm)
+    Rule: board setup constraints; warning
+    @(131.0000 mm, 89.4000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(131.9150 mm, 90.7975 mm): PTH pad 1 [/COL3] of SW20
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0304 mm)
+    Rule: board setup constraints; warning
+    @(105.2000 mm, 165.4000 mm): Via [/COL2] on F.Cu - B.Cu
+    @(105.7212 mm, 166.9975 mm): PTH pad 1 [/COL2] of SW76
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0199 mm)
+    Rule: board setup constraints; warning
+    @(117.6275 mm, 147.9475 mm): PTH pad 1 [/COL2] of SW62
+    @(117.0000 mm, 146.4000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0742 mm)
+    Rule: board setup constraints; warning
+    @(107.8000 mm, 127.2000 mm): Via [/COL2] on F.Cu - B.Cu
+    @(108.1025 mm, 128.8975 mm): PTH pad 1 [/COL2] of SW48
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(103.3400 mm, 109.8475 mm): PTH pad 1 [/COL2] of SW33
+    @(102.8000 mm, 108.2000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0512 mm)
+    Rule: board setup constraints; warning
+    @(93.8150 mm, 90.7975 mm): PTH pad 1 [/COL2] of SW18
+    @(94.4000 mm, 89.2000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0213 mm)
+    Rule: board setup constraints; warning
+    @(82.4000 mm, 165.4000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(81.9088 mm, 166.9975 mm): PTH pad 1 [/COL1] of SW75
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0017 mm)
+    Rule: board setup constraints; warning
+    @(98.0000 mm, 146.4000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(98.5775 mm, 147.9475 mm): PTH pad 1 [/COL1] of SW61
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0662 mm)
+    Rule: board setup constraints; warning
+    @(89.0525 mm, 128.8975 mm): PTH pad 1 [/COL1] of SW47
+    @(88.8000 mm, 127.2000 mm): Via [/COL1] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0688 mm)
+    Rule: board setup constraints; warning
+    @(83.8000 mm, 108.2000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(84.2900 mm, 109.8475 mm): PTH pad 1 [/COL1] of SW32
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0691 mm)
+    Rule: board setup constraints; warning
+    @(74.7650 mm, 90.7975 mm): PTH pad 1 [/COL1] of SW17
+    @(75.4000 mm, 89.2000 mm): Via [/COL1] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0251 mm)
+    Rule: board setup constraints; warning
+    @(58.6000 mm, 165.4000 mm): Via [/COL0] on F.Cu - B.Cu
+    @(58.0962 mm, 166.9975 mm): PTH pad 1 [/COL0] of SW74
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(67.6213 mm, 147.9475 mm): PTH pad 1 [/COL0] of SW60
+    @(67.6000 mm, 146.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0671 mm)
+    Rule: board setup constraints; warning
+    @(62.8588 mm, 128.8975 mm): PTH pad 1 [/COL0] of SW46
+    @(62.6000 mm, 127.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0653 mm)
+    Rule: board setup constraints; warning
+    @(60.4775 mm, 109.8475 mm): PTH pad 1 [/COL0] of SW31
+    @(60.0000 mm, 108.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(55.7150 mm, 90.7975 mm): PTH pad 1 [/COL0] of SW16
+    @(55.8000 mm, 89.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0117 mm)
+    Rule: board setup constraints; warning
+    @(346.2275 mm, 171.7600 mm): PTH pad 1 [/COL13] of SW83
+    @(346.8000 mm, 170.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0135 mm)
+    Rule: board setup constraints; warning
+    @(326.6000 mm, 170.2000 mm): Via [/COL12] on F.Cu - B.Cu
+    @(327.1775 mm, 171.7600 mm): PTH pad 1 [/COL12] of SW82
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0713 mm)
+    Rule: board setup constraints; warning
+    @(308.1275 mm, 171.7600 mm): PTH pad 1 [/COL11] of SW81
+    @(307.4000 mm, 170.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0285 mm)
+    Rule: board setup constraints; warning
+    @(284.3150 mm, 166.9975 mm): PTH pad 1 [/COL10] of SW80
+    @(283.8000 mm, 165.4000 mm): Via [/COL10] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0804 mm)
+    Rule: board setup constraints; warning
+    @(264.6000 mm, 165.4000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(265.2650 mm, 166.9975 mm): PTH pad 1 [/COL9] of SW79
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0618 mm)
+    Rule: board setup constraints; warning
+    @(246.2150 mm, 166.9975 mm): PTH pad 1 [/COL8] of SW78
+    @(245.6000 mm, 165.4000 mm): Via [/COL8] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0424 mm)
+    Rule: board setup constraints; warning
+    @(177.1588 mm, 166.9975 mm): PTH pad 1 [/COL5] of SW77
+    @(176.6000 mm, 165.4000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0304 mm)
+    Rule: board setup constraints; warning
+    @(105.2000 mm, 165.4000 mm): Via [/COL2] on F.Cu - B.Cu
+    @(105.7212 mm, 166.9975 mm): PTH pad 1 [/COL2] of SW76
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0213 mm)
+    Rule: board setup constraints; warning
+    @(82.4000 mm, 165.4000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(81.9088 mm, 166.9975 mm): PTH pad 1 [/COL1] of SW75
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0251 mm)
+    Rule: board setup constraints; warning
+    @(58.6000 mm, 165.4000 mm): Via [/COL0] on F.Cu - B.Cu
+    @(58.0962 mm, 166.9975 mm): PTH pad 1 [/COL0] of SW74
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0692 mm)
+    Rule: board setup constraints; warning
+    @(327.1775 mm, 152.7100 mm): PTH pad 1 [/COL12] of SW73
+    @(327.0000 mm, 151.0000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0975 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 147.9475 mm): PTH pad 1 [/COL13] of SW72
+    @(351.0000 mm, 146.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(296.2000 mm, 146.2000 mm): Via [/COL11] on F.Cu - B.Cu
+    @(296.2212 mm, 147.9475 mm): PTH pad 1 [/COL11] of SW71
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0977 mm)
+    Rule: board setup constraints; warning
+    @(270.0000 mm, 146.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(270.0275 mm, 147.9475 mm): PTH pad 1 [/COL10] of SW70
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(251.0000 mm, 146.2000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(250.9775 mm, 147.9475 mm): PTH pad 1 [/COL9] of SW69
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0990 mm)
+    Rule: board setup constraints; warning
+    @(231.9275 mm, 147.9475 mm): PTH pad 1 [/COL8] of SW68
+    @(232.0000 mm, 146.2000 mm): Via [/COL8] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0992 mm)
+    Rule: board setup constraints; warning
+    @(212.8775 mm, 147.9475 mm): PTH pad 1 [/COL7] of SW67
+    @(212.8000 mm, 146.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0977 mm)
+    Rule: board setup constraints; warning
+    @(193.8000 mm, 146.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(193.8275 mm, 147.9475 mm): PTH pad 1 [/COL6] of SW66
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(174.8000 mm, 146.2000 mm): Via [/COL5] on F.Cu - B.Cu
+    @(174.7775 mm, 147.9475 mm): PTH pad 1 [/COL5] of SW65
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0990 mm)
+    Rule: board setup constraints; warning
+    @(155.8000 mm, 146.2000 mm): Via [/COL4] on F.Cu - B.Cu
+    @(155.7275 mm, 147.9475 mm): PTH pad 1 [/COL4] of SW64
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0992 mm)
+    Rule: board setup constraints; warning
+    @(136.6000 mm, 146.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(136.6775 mm, 147.9475 mm): PTH pad 1 [/COL3] of SW63
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0199 mm)
+    Rule: board setup constraints; warning
+    @(117.6275 mm, 147.9475 mm): PTH pad 1 [/COL2] of SW62
+    @(117.0000 mm, 146.4000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0017 mm)
+    Rule: board setup constraints; warning
+    @(98.0000 mm, 146.4000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(98.5775 mm, 147.9475 mm): PTH pad 1 [/COL1] of SW61
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0976 mm)
+    Rule: board setup constraints; warning
+    @(67.6213 mm, 147.9475 mm): PTH pad 1 [/COL0] of SW60
+    @(67.6000 mm, 146.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0475 mm)
+    Rule: board setup constraints; warning
+    @(351.0000 mm, 127.2000 mm): Via [/COL13] on F.Cu - B.Cu
+    @(350.9900 mm, 128.8975 mm): PTH pad 1 [/COL13] of SW59
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0723 mm)
+    Rule: board setup constraints; warning
+    @(310.5088 mm, 128.8975 mm): PTH pad 1 [/COL12] of SW58
+    @(310.8000 mm, 127.2000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0654 mm)
+    Rule: board setup constraints; warning
+    @(279.5525 mm, 128.8975 mm): PTH pad 1 [/COL11] of SW57
+    @(279.8000 mm, 127.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0734 mm)
+    Rule: board setup constraints; warning
+    @(260.8000 mm, 127.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(260.5025 mm, 128.8975 mm): PTH pad 1 [/COL10] of SW56
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0827 mm)
+    Rule: board setup constraints; warning
+    @(241.4525 mm, 128.8975 mm): PTH pad 1 [/COL9] of SW55
+    @(241.8000 mm, 127.2000 mm): Via [/COL9] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0934 mm)
+    Rule: board setup constraints; warning
+    @(222.8000 mm, 127.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(222.4025 mm, 128.8975 mm): PTH pad 1 [/COL8] of SW54
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0654 mm)
+    Rule: board setup constraints; warning
+    @(203.3525 mm, 128.8975 mm): PTH pad 1 [/COL7] of SW53
+    @(203.6000 mm, 127.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0734 mm)
+    Rule: board setup constraints; warning
+    @(184.6000 mm, 127.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(184.3025 mm, 128.8975 mm): PTH pad 1 [/COL6] of SW52
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0662 mm)
+    Rule: board setup constraints; warning
+    @(165.2525 mm, 128.8975 mm): PTH pad 1 [/COL5] of SW51
+    @(165.0000 mm, 127.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0595 mm)
+    Rule: board setup constraints; warning
+    @(146.2025 mm, 128.8975 mm): PTH pad 1 [/COL4] of SW50
+    @(146.0000 mm, 127.2000 mm): Via [/COL4] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(126.8000 mm, 127.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(127.1525 mm, 128.8975 mm): PTH pad 1 [/COL3] of SW49
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0742 mm)
+    Rule: board setup constraints; warning
+    @(107.8000 mm, 127.2000 mm): Via [/COL2] on F.Cu - B.Cu
+    @(108.1025 mm, 128.8975 mm): PTH pad 1 [/COL2] of SW48
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0662 mm)
+    Rule: board setup constraints; warning
+    @(89.0525 mm, 128.8975 mm): PTH pad 1 [/COL1] of SW47
+    @(88.8000 mm, 127.2000 mm): Via [/COL1] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0671 mm)
+    Rule: board setup constraints; warning
+    @(62.8588 mm, 128.8975 mm): PTH pad 1 [/COL0] of SW46
+    @(62.6000 mm, 127.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 109.8475 mm): PTH pad 1 [/COL13] of SW45
+    @(351.0000 mm, 108.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0041 mm)
+    Rule: board setup constraints; warning
+    @(317.8000 mm, 108.2000 mm): Via [/COL12] on F.Cu - B.Cu
+    @(317.6525 mm, 109.8475 mm): PTH pad 1 [/COL12] of SW44
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0552 mm)
+    Rule: board setup constraints; warning
+    @(293.8400 mm, 109.8475 mm): PTH pad 1 [/COL11] of SW43
+    @(293.4000 mm, 108.2000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0430 mm)
+    Rule: board setup constraints; warning
+    @(274.4000 mm, 108.2000 mm): Via [/COL10] on F.Cu - B.Cu
+    @(274.7900 mm, 109.8475 mm): PTH pad 1 [/COL10] of SW42
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(255.7400 mm, 109.8475 mm): PTH pad 1 [/COL9] of SW41
+    @(255.2000 mm, 108.2000 mm): Via [/COL9] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0688 mm)
+    Rule: board setup constraints; warning
+    @(236.2000 mm, 108.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(236.6900 mm, 109.8475 mm): PTH pad 1 [/COL8] of SW40
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0552 mm)
+    Rule: board setup constraints; warning
+    @(217.6400 mm, 109.8475 mm): PTH pad 1 [/COL7] of SW39
+    @(217.2000 mm, 108.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(198.5900 mm, 109.8475 mm): PTH pad 1 [/COL7] of SW38
+    @(199.6000 mm, 108.6000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0605 mm)
+    Rule: board setup constraints; warning
+    @(180.0000 mm, 108.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(179.5400 mm, 109.8475 mm): PTH pad 1 [/COL6] of SW37
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0746 mm)
+    Rule: board setup constraints; warning
+    @(160.4900 mm, 109.8475 mm): PTH pad 1 [/COL5] of SW36
+    @(161.0000 mm, 108.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0364 mm)
+    Rule: board setup constraints; warning
+    @(141.4400 mm, 109.8475 mm): PTH pad 1 [/COL4] of SW35
+    @(141.8000 mm, 108.2000 mm): Via [/COL4] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0430 mm)
+    Rule: board setup constraints; warning
+    @(122.0000 mm, 108.2000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(122.3900 mm, 109.8475 mm): PTH pad 1 [/COL3] of SW34
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0837 mm)
+    Rule: board setup constraints; warning
+    @(103.3400 mm, 109.8475 mm): PTH pad 1 [/COL2] of SW33
+    @(102.8000 mm, 108.2000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0688 mm)
+    Rule: board setup constraints; warning
+    @(83.8000 mm, 108.2000 mm): Via [/COL1] on F.Cu - B.Cu
+    @(84.2900 mm, 109.8475 mm): PTH pad 1 [/COL1] of SW32
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0653 mm)
+    Rule: board setup constraints; warning
+    @(60.4775 mm, 109.8475 mm): PTH pad 1 [/COL0] of SW31
+    @(60.0000 mm, 108.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(350.9900 mm, 90.7975 mm): PTH pad 1 [/COL13] of SW30
+    @(351.0000 mm, 89.2000 mm): Via [/COL13] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0269 mm)
+    Rule: board setup constraints; warning
+    @(312.8900 mm, 90.7975 mm): PTH pad 1 [/COL12] of SW29
+    @(313.4000 mm, 89.2000 mm): Via [/COL12] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0042 mm)
+    Rule: board setup constraints; warning
+    @(284.3150 mm, 90.7975 mm): PTH pad 1 [/COL11] of SW28
+    @(285.2000 mm, 89.4000 mm): Via [/COL11] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0314 mm)
+    Rule: board setup constraints; warning
+    @(265.2650 mm, 90.7975 mm): PTH pad 1 [/COL10] of SW27
+    @(266.2000 mm, 89.4000 mm): Via [/COL10] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0512 mm)
+    Rule: board setup constraints; warning
+    @(246.8000 mm, 89.2000 mm): Via [/COL9] on F.Cu - B.Cu
+    @(246.2150 mm, 90.7975 mm): PTH pad 1 [/COL9] of SW26
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0691 mm)
+    Rule: board setup constraints; warning
+    @(227.8000 mm, 89.2000 mm): Via [/COL8] on F.Cu - B.Cu
+    @(227.1650 mm, 90.7975 mm): PTH pad 1 [/COL8] of SW25
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0195 mm)
+    Rule: board setup constraints; warning
+    @(208.1150 mm, 90.7975 mm): PTH pad 1 [/COL7] of SW24
+    @(208.6000 mm, 89.2000 mm): Via [/COL7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(189.0000 mm, 89.2000 mm): Via [/COL6] on F.Cu - B.Cu
+    @(189.0650 mm, 90.7975 mm): PTH pad 1 [/COL6] of SW23
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0618 mm)
+    Rule: board setup constraints; warning
+    @(170.0150 mm, 90.7975 mm): PTH pad 1 [/COL5] of SW22
+    @(169.4000 mm, 89.2000 mm): Via [/COL5] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0483 mm)
+    Rule: board setup constraints; warning
+    @(150.0000 mm, 89.4000 mm): Via [/COL4] on F.Cu - B.Cu
+    @(150.9650 mm, 90.7975 mm): PTH pad 1 [/COL4] of SW21
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0204 mm)
+    Rule: board setup constraints; warning
+    @(131.0000 mm, 89.4000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(131.9150 mm, 90.7975 mm): PTH pad 1 [/COL3] of SW20
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(114.0000 mm, 89.6000 mm): Via [/COL3] on F.Cu - B.Cu
+    @(112.8650 mm, 90.7975 mm): PTH pad 1 [/COL3] of SW19
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0512 mm)
+    Rule: board setup constraints; warning
+    @(93.8150 mm, 90.7975 mm): PTH pad 1 [/COL2] of SW18
+    @(94.4000 mm, 89.2000 mm): Via [/COL2] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0691 mm)
+    Rule: board setup constraints; warning
+    @(74.7650 mm, 90.7975 mm): PTH pad 1 [/COL1] of SW17
+    @(75.4000 mm, 89.2000 mm): Via [/COL1] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(55.7150 mm, 90.7975 mm): PTH pad 1 [/COL0] of SW16
+    @(55.8000 mm, 89.2000 mm): Via [/COL0] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0101 mm)
+    Rule: board setup constraints; warning
+    @(179.5400 mm, 66.9850 mm): PTH pad 1 [/COL6] of SW7
+    @(181.2000 mm, 67.0000 mm): Via [/COL6] on F.Cu - B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

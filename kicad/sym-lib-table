@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PCM_marbastlib-mx")(type "KiCad")(uri "${KIPRJMOD}/libs/marbastlib-mx.kicad_sym")(options "")(descr "marbastlib MX parts, copied into the project (CERN-OHL-P)"))
+  (lib (name "keyboard83")(type "KiCad")(uri "${KIPRJMOD}/libs/keyboard83.kicad_sym")(options "")(descr "Project parts: RP2040-Zero"))
+)
