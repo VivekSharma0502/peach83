@@ -43,4 +43,4 @@ The CAD is parametric (CadQuery 2.8, ezdxf 1.4). From the repo root:
 python mechanical/source/peach83.py . mechanical
 ```
 
-It reads `kicad/keyboard83.kicad_pcb`, `plate/switch-plate.dxf` and `layout/keyboard-layout.json`, so hole positions always follow the PCB. `verification.json` records the clearance and mesh checks from the last build.
+It reads `kicad/keyboard83.kicad_pcb`, `plate/switch-plate.dxf` and `layout/keyboard-layout.json`, so hole positions always follow the PCB. `verification.json` records the clearance and mesh checks from the last build. Then `python mechanical/source/illustrate.py` redraws the drawing and previews, and `python mechanical/source/handbook.py` rewrites `fabrication.html`.
